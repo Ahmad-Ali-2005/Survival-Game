@@ -1,0 +1,206 @@
+{
+	"assetNamespace": "fab",
+	"listing":
+	{
+		"averageRating": 5,
+		"createdAt": "",
+		"description": "<p>Realistic mobile tree model for your <span>architecture </span>or simulation projects in FBX format</p><p>&nbsp;</p><p>Each tree has only 2 materials for the trunk and leaves to be optimized and easy to customize</p><p>&nbsp;</p><p>The textures are very high quality and were photographed with an iPhone 16 camera</p><p>&nbsp;</p><p>The tree are based on real AAA mobile game development experience and have an ideal quality for use in your mobile games</p><p></p><h4><strong>Our other products Fab Store :</strong></h4><p></p><p><a target=\"_blank\" href=\"https://www.fab.com/listings/76cfb0d0-ba62-4c6b-af88-b18539883acc\" rel=\"noopener noreferrer nofollow\"><strong>Complete Trees Bundle (All in one)</strong></a></p><p></p><p><a target=\"_blank\" href=\"https://www.fab.com/listings/26b45e77-1586-4d3f-b887-125e0d97256c\" rel=\"noopener noreferrer nofollow\"><strong>Realistic Mega Trees Bundle (Mobile/PC)</strong></a></p><p></p><p><a target=\"_blank\" href=\"https://www.fab.com/listings/76e72356-70fb-4d5a-a1a4-8f9c6ff7ec0f\" rel=\"noopener noreferrer nofollow\"><strong>Realistic Trees Bundle 1 (Mobile/PC)</strong></a></p><p></p><p><a target=\"_blank\" href=\"https://www.fab.com/listings/7b2e8053-7df9-4873-b449-70412d4bd9f8\" rel=\"noopener noreferrer nofollow\"><strong>Realistic Trees Bundle 2 (Mobile/PC)</strong></a></p><p></p><p><a target=\"_blank\" href=\"https://www.fab.com/listings/0d6e493a-6177-4fac-8298-6435eb41f2dc\" rel=\"noopener noreferrer nofollow\"><strong>Realistic Trees Bundle 3 (Mobile/PC)</strong></a></p><p></p><p><a target=\"_blank\" href=\"https://www.fab.com/listings/e431f801-b42e-4c7d-8572-372c4f89dfaf\" rel=\"noopener noreferrer nofollow\"><strong>Realistic Winter Trees Bundle (Mobile/PC)</strong></a></p><p></p><p><a target=\"_blank\" href=\"https://www.fab.com/listings/4af3e5b7-12f3-45a4-b841-cf3171eb47cc\" rel=\"noopener noreferrer nofollow\"><strong>Realistic Pine Trees Bundle (Mobile/PC)</strong></a></p><p></p><p><a target=\"_blank\" href=\"https://www.fab.com/listings/109d2cbe-3ecc-4ce3-b6f7-1bb6de16e9d7\" rel=\"noopener noreferrer nofollow\"><strong>Realistic Palm Trees Bundle (Mobile/PC)</strong></a></p><p></p><p></p>",
+		"isAiForbidden": false,
+		"isAiGenerated": false,
+		"lastUpdatedAt": "2025-09-05T10:23:20.444516Z",
+		"listingType": "3d-model",
+		"media": "https://media.fab.com/image_previews/gallery_images/02049214-d5cb-4020-af1f-e4ad17271f88/a81df06e-ff2c-4574-a1d7-cf02cae04054.jpg",
+		"publishedAt": "2025-09-05T10:23:01.642035Z",
+		"reviewCount": 2,
+		"thumbnail": "https://media.fab.com/image_previews/gallery_images/894e32a7-6e5d-4d35-bbc9-476fb2f40bbe/c7a8adc8-eca1-4f7d-b7ae-2e405f993e7a.jpg",
+		"title": "Mobile Trees Model",
+		"uid": "87f57389-c909-415d-8533-863c221a1530",
+		"updatedAt": "",
+		"user":
+		{
+			"coverImageUrl": "",
+			"profileImageUrl": "",
+			"sellerName": "Tree Master",
+			"uid": "e0667cdd-edf8-427b-bec5-9573dd63a942"
+		},
+		"tags": [
+			{
+				"name": "New",
+				"slug": "new",
+				"uid": "09a44eb1-2a36-4a34-b8ef-c74dd8aa7d40"
+			},
+			{
+				"name": "Tropical",
+				"slug": "tropical",
+				"uid": "24421ef4-e086-4ae1-899a-467473fa6c68"
+			},
+			{
+				"name": "Sale",
+				"slug": "sale",
+				"uid": "25025e76-0d21-4ad7-8aab-c0137180c205"
+			},
+			{
+				"name": "Lumen",
+				"slug": "lumen",
+				"uid": "32e6dc4b-d497-472f-b46d-26ddc78e4beb"
+			},
+			{
+				"name": "Tree",
+				"slug": "tree",
+				"uid": "365e087d-8586-4b06-94e8-69c855e5f0aa"
+			},
+			{
+				"name": "Green",
+				"slug": "green",
+				"uid": "38657bda-cbb3-496e-a759-63d621634c91"
+			},
+			{
+				"name": "Plant",
+				"slug": "plant",
+				"uid": "39825278-7eee-4f2e-aa9e-fa21a6f08c4f"
+			},
+			{
+				"name": "Lowpoly",
+				"slug": "lowpoly",
+				"uid": "451806dc-649e-43b7-9c2e-a54485de14b6"
+			},
+			{
+				"name": "Foliage",
+				"slug": "foliage",
+				"uid": "45b78899-8767-46eb-a59e-1fe6293e5644"
+			},
+			{
+				"name": "Mobile",
+				"slug": "mobile",
+				"uid": "6854df7b-c624-4317-b5d4-f765154c7b72"
+			},
+			{
+				"name": "Android",
+				"slug": "android",
+				"uid": "81d2e1c4-b850-4d87-87eb-894d9f74c9d4"
+			},
+			{
+				"name": "Highpoly",
+				"slug": "highpoly",
+				"uid": "8bf2a03d-153f-4e35-9865-202de54d75d3"
+			},
+			{
+				"name": "Environment",
+				"slug": "environment",
+				"uid": "8c584304-8d10-44ca-8982-685cae643973"
+			},
+			{
+				"name": "Superior",
+				"slug": "superior",
+				"uid": "8c811889-e2ca-4e3d-8ad8-ceca4b9d2256"
+			},
+			{
+				"name": "Nature",
+				"slug": "nature",
+				"uid": "8d858676-26d9-4329-b3f7-0b3a4107b7f9"
+			},
+			{
+				"name": "Realistic",
+				"slug": "realistic",
+				"uid": "93b0d3f1-a96c-4d68-9d44-69a313519e32"
+			},
+			{
+				"name": "Interior",
+				"slug": "interior",
+				"uid": "9c40f9f3-f44a-4fba-8221-80d7ef90592a"
+			},
+			{
+				"name": "Desktop",
+				"slug": "desktop",
+				"uid": "b4f94532-adb5-4608-8fa0-ebab630a3ee2"
+			},
+			{
+				"name": "Optimized",
+				"slug": "optimized",
+				"uid": "b80236ef-8966-43ab-b564-cfa99bf22b10"
+			},
+			{
+				"name": "Pack",
+				"slug": "pack",
+				"uid": "b8a16ac4-6252-4eb3-99e8-aa328ec56937"
+			},
+			{
+				"name": "Collection",
+				"slug": "collection",
+				"uid": "c6c75a86-8194-4952-a4b6-8c637d43576d"
+			},
+			{
+				"name": "Architecture",
+				"slug": "architecture",
+				"uid": "cfb43d77-a91f-42ad-bd9d-b472c97d3f06"
+			},
+			{
+				"name": "Nanite",
+				"slug": "nanite",
+				"uid": "debf115a-79c6-4e18-ad7f-e922792d7313"
+			},
+			{
+				"name": "Jungle",
+				"slug": "jungle",
+				"uid": "e9fa2284-0cb5-4f01-b9e9-486906dfcfe4"
+			},
+			{
+				"name": "Simulation",
+				"slug": "simulation",
+				"uid": "fc3dd574-71c0-4acf-8d38-fb7c969b3262"
+			}
+		],
+		"category":
+		{
+			"name": "Trees",
+			"path": "nature-plants/trees",
+			"slug": "nature-plants--trees",
+			"uid": "863c04e2-f67a-4ae4-a408-e66355330f54"
+		},
+		"assetFormats": [
+			{
+				"assetFormatType":
+				{
+					"name": "Unreal Engine",
+					"groupName": "Game Engine Formats",
+					"code": "unreal-engine",
+					"icon": "unreal-engine",
+					"extensions": [
+						"uasset",
+						"uproject"
+					]
+				}
+			},
+			{
+				"assetFormatType":
+				{
+					"name": "FBX",
+					"groupName": "3D Exchange Formats",
+					"code": "fbx",
+					"icon": "cube",
+					"extensions": [
+						"fbx"
+					]
+				}
+			}
+		],
+		"_PluginMetas":
+		{
+			"apiDataVersion": "0.0.1",
+			"entitlementUid": "3c54717a-e38f-46e3-ae8c-ea2e2132e6e2",
+			"cacheSize": 0,
+			"downloaded": []
+		}
+	},
+	"target": "",
+	"quality": "",
+	"format": "fbx",
+	"fileId": "a1b23631-8238-44dd-8904-920c68b79a42",
+	"platformIncluded": "",
+	"distributionPointBaseUrls": [],
+	"distributionMethod": "",
+	"entitlementUid": "3c54717a-e38f-46e3-ae8c-ea2e2132e6e2",
+	"invertedNormal": false,
+	"isConverted": false,
+	"isQuixel": false
+}

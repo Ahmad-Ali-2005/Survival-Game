@@ -1,0 +1,21 @@
+# Unreal Engine common ignores
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.user
+*.userprefs
+.vs/
+.vscode/
+/.idea/
+*.log
+*.target
+
+# macOS
+.DS_Store
