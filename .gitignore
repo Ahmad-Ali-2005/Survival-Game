@@ -19,3 +19,6 @@ Build/
 
 # macOS
 .DS_Store
+
+# Ignore zip archives (user requested to exclude .zip from Source and uploads)
+*.zip
